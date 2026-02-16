@@ -1,0 +1,87 @@
+Time: 2025-12-31 11:47:41.179565
+User Query: what is FIR?
+AI Response: ⚠️ AI Advocate (Fallback Mode)
+
+This system provides legal awareness only.
+
+Example Legal Information:
+- FIR (First Information Report) is a written document prepared by police when information about a cognizable offence is received.
+- Consumer complaints can be filed through consumer courts or online portals.
+- Cyber harassment should be reported to the cyber crime cell.
+
+Please consult a qualified lawyer for professional legal advice.
+------------------------------------------------------------
+Time: 2025-12-31 11:53:56.367333
+User Query: what is FIR?
+AI Response: FIR (First Information Report) is a document prepared by police when they receive information about a cognizable offense.
+------------------------------------------------------------
+Time: 2025-12-31 11:54:06.300812
+User Query: HOW TO FILE AN COMPLAINT
+AI Response: ⚠️ AI Advocate (Fallback Mode)
+This system provides legal awareness only.
+Please consult a qualified lawyer for professional advice.
+------------------------------------------------------------
+Time: 2026-01-30 09:19:29.324048
+User Query: FIR?
+AI Response: FIR (First Information Report) is a document prepared by police when they receive information about a cognizable offense.
+------------------------------------------------------------
+Time: 2026-01-30 09:19:54.482762
+User Query: Consumer complaint 
+AI Response: Consumer complaints can be filed through consumer courts or online portals. Keep receipts and documents ready.
+------------------------------------------------------------
+Time: 2026-01-30 09:23:56.147460
+User Query: legal notice?
+AI Response: A legal notice is a formal communication sent before filing a case to resolve a dispute.
+------------------------------------------------------------
+Time: 2026-01-30 09:26:28.760060
+User Query: FIR?
+AI Response: FIR (First Information Report) is a document prepared by police when they receive information about a cognizable offense.
+------------------------------------------------------------
+Time: 2026-01-30 09:30:48.386654
+User Query: it was an rape case/
+AI Response: Rape is a punishable offense under Section 376 IPC. FIR should be filed immediately.
+------------------------------------------------------------
+Time: 2026-01-30 10:09:02.286986
+User Query: women safety
+AI Response: Women safety laws protect against harassment, domestic violence, and abuse. Complaints can be filed at police stations.
+------------------------------------------------------------
+Time: 2026-02-05 18:12:28.285876
+User Query: hii
+AI Response: ⚠️ AI Advocate (Fallback Mode)
+This system provides legal awareness only.
+Please consult a qualified lawyer for professional advice.
+------------------------------------------------------------
+Time: 2026-02-05 18:12:28.491217
+User Query: 
+AI Response: ⚠️ AI Advocate (Fallback Mode)
+This system provides legal awareness only.
+Please consult a qualified lawyer for professional advice.
+------------------------------------------------------------
+Time: 2026-02-05 18:12:28.698474
+User Query: 
+AI Response: ⚠️ AI Advocate (Fallback Mode)
+This system provides legal awareness only.
+Please consult a qualified lawyer for professional advice.
+------------------------------------------------------------
+Time: 2026-02-05 18:12:36.419576
+User Query: fir?
+AI Response: FIR (First Information Report) is a document prepared by police when they receive information about a cognizable offense.
+------------------------------------------------------------
+Time: 2026-02-05 18:12:43.951429
+User Query: women safety
+AI Response: Women safety laws protect against harassment, domestic violence, and abuse. Complaints can be filed at police stations.
+------------------------------------------------------------
+Time: 2026-02-05 18:12:53.231861
+User Query: licence issuse
+AI Response: ⚠️ AI Advocate (Fallback Mode)
+This system provides legal awareness only.
+Please consult a qualified lawyer for professional advice.
+------------------------------------------------------------
+Time: 2026-02-05 18:13:29.492970
+User Query: fir?
+AI Response: FIR (First Information Report) is a document prepared by police when they receive information about a cognizable offense.
+------------------------------------------------------------
+Time: 2026-02-05 18:13:35.225702
+User Query: women safety?
+AI Response: Women safety laws protect against harassment, domestic violence, and abuse. Complaints can be filed at police stations.
+------------------------------------------------------------
